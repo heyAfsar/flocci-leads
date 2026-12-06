@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flocci Leads | India-First B2B Prospecting, Lead Scoring &amp; Call Queue</title>
+  <meta name="description" content="Discover Indian businesses from MCA registries, directories, and live crawls. Inspect qualification reasons, reveal contacts on demand, and work a prioritised 4-tier call queue. Free to start." />
+  <link rel="canonical" href="https://heyafsar.github.io/flocci-leads/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Flocci Leads | Put a serious prospecting engine behind your team" />
+  <meta property="og:description" content="India-first B2B lead discovery across MCA registries, directories, and live crawls, with explained qualification scores, controlled contact reveals, and a prioritised call queue." />
+  <meta property="og:url" content="https://heyafsar.github.io/flocci-leads/" />
+  <meta property="og:image" content="https://heyafsar.github.io/flocci-leads/cover.png" />
+  <meta property="og:site_name" content="Flocci Technologies" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Flocci Leads | India-First B2B Prospecting &amp; Call Queue" />
+  <meta name="twitter:description" content="Discover Indian businesses, inspect qualification reasons, reveal contacts on demand, and work a prioritised call queue at leads.flocci.in." />
+  <meta name="twitter:image" content="https://heyafsar.github.io/flocci-leads/cover.png" />
+
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-alt: #f3f0e8;
+      --ink: #141413;
+      --ink-muted: #5c5a54;
+      --border: #e5e0d5;
+      --accent: #0f62fe;
+      --accent-ink: #ffffff;
+      --accent-soft: #eaf1ff;
+      --good: #166534;
+      --good-bg: #dcfce7;
+      --radius: 14px;
+      --max-w: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+    header.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+    .brand span { color: var(--accent); }
+    nav.topnav { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; font-size: 0.92rem; }
+    nav.topnav a { color: var(--ink-muted); font-weight: 500; }
+    nav.topnav a:hover { color: var(--ink); text-decoration: none; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 9px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); }
+    .btn-primary:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+    .btn-secondary:hover { text-decoration: none; background: var(--surface-alt); }
+
+    .hero { padding: 56px 0 40px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin: 0 0 16px;
+    }
+    .lead {
+      font-size: 1.15rem;
+      color: var(--ink-muted);
+      max-width: 720px;
+      margin: 0 0 26px;
+    }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 34px; }
+    .hero-media {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(20, 20, 19, 0.06);
+    }
+    .hero-media img { display: block; width: 100%; height: auto; }
+
+    section { padding: 48px 0; border-top: 1px solid var(--border); }
+    h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+      letter-spacing: -0.02em;
+      margin: 0 0 12px;
+    }
+    .section-intro { color: var(--ink-muted); max-width: 740px; margin: 0 0 28px; }
+
+    .split-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+    }
+    .card-muted { background: var(--surface-alt); }
+    .card h3 { margin: 0 0 10px; font-size: 1.1rem; }
+    .card p { margin: 0 0 12px; color: var(--ink-muted); }
+    .card p:last-child { margin-bottom: 0; }
+    .timeline-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .timeline-list li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--good-bg);
+      color: var(--good);
+      margin-bottom: 8px;
+    }
+
+    .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.94rem; }
+    th, td { padding: 14px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface-alt); font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+
+    .faq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 48px;
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Flocci Technologies",
+        "url": "https://flocci.in"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Flocci Leads",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://leads.flocci.in",
+        "description": "India-first B2B lead-intelligence and cold-outreach engine. Discovers businesses from MCA registries, directories, and live crawls, scores and qualifies leads with reasons, masks contacts until reveal, and feeds a 4-tier prioritised call queue.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Flocci Technologies",
+          "url": "https://flocci.in"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR",
+          "description": "Free to start with a Flocci Account. Includes 1,000 Founders Gift credits plus 500 free monthly credits."
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where does Flocci Leads find Indian B2B businesses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flocci Leads cascades across the MCA company registry (CIN, incorporation date, authorized capital, active status, directors), OpenStreetMap, Google Places, regional Indian business directories, and live website crawls."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do controlled contact reveals work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Phone numbers and emails are masked by default. Reps inspect the company, source, and qualification reasons first, and only reveal contacts when ready to work the lead."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the 4-tier call queue prioritised?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The call queue automatically sorts leads into four tiers: Follow-up due, Hot uncalled, No-answer retry, and Warm unworked."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What outreach scripts can Flocci Leads generate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flocci Intelligence generates personalized cold-call openers, WhatsApp messages, and email pitches in four selectable tones: Assertive, Consultative, Friendly, and Direct."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Flocci Leads integrate with Flocci Graph and sibling apps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Leads emits PII-free operational events to Flocci Graph, feeds follow-up tasks into Flocci Projects, shares saved research audience cues with Flocci Pulse, and exposes panels in Flocci Graph Search."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">Flocci <span>Leads</span></a>
+      <nav class="topnav">
+        <a href="#storyboard">Storyboard</a>
+        <a href="#features">Capabilities</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#compare">Compare</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary" href="https://leads.flocci.in">Open Leads</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="border-top:none;">
+      <div class="container">
+        <span class="eyebrow">India-First B2B Lead Intelligence &amp; Call Queue</span>
+        <h1>Put a serious prospecting engine behind your team.</h1>
+        <p class="lead">
+          Discover Indian businesses from MCA registries, directories, and live crawls, inspect qualification reasons before spending a credit, and work a prioritised 4-tier call queue with tailored cold-call, WhatsApp, and email scripts.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://leads.flocci.in">Launch leads.flocci.in</a>
+          <a class="btn btn-secondary" href="https://account.flocci.in/plans">Free Credits &amp; Plans</a>
+          <a class="btn btn-secondary" href="https://flocci.in">Explore Flocci Ecosystem</a>
+        </div>
+        <div class="hero-media">
+          <img src="cover.png" alt="Flocci Leads Cover" />
+        </div>
+      </div>
+    </section>
+
+    <section id="storyboard">
+      <div class="container">
+        <h2>A Day Inside Flocci Leads</h2>
+        <p class="section-intro">Stop buying stale US-centric spreadsheets full of dead numbers. Here is how an India-first outbound team moves from plain-English search to live conversations.</p>
+
+        <div class="split-grid" style="margin-bottom: 22px;">
+          <div class="card card-muted">
+            <h3>Before: Stale Lists and Blind Dials</h3>
+            <p>Global B2B databases miss most Indian SMBs entirely. You burn export credits on unverified rows, call disconnected landlines, and lose track of follow-ups across spreadsheets and WhatsApp chats.</p>
+          </div>
+          <div class="card">
+            <h3>After: Verified Discovery to Prioritised Queue</h3>
+            <p>Natural-language queries fan out across MCA company registries, directories, and live crawls. You inspect A+ to C fit reasons first, reveal contacts on demand, and dial straight from a 4-tier queue with AI scripts.</p>
+          </div>
+        </div>
+
+        <ul class="timeline-list">
+          <li><strong>10:01 AM - Multi-Source Discovery:</strong> Search <em>"HR heads at manufacturing companies in Pune"</em>. Leads cascades across MCA registries (CIN, capital, active status, directors), OpenStreetMap, Google Places, directories, and live crawls.</li>
+          <li><strong>10:04 AM - Qualification with Reasons:</strong> Inspect Urgency, Contactability, and Conversion Likelihood scores plus an automated explanation before revealing any phone or email.</li>
+          <li><strong>10:06 AM - Controlled Contact Reveals:</strong> Unmask phone and email only for qualified targets, with every reveal logged for audit visibility.</li>
+          <li><strong>10:10 AM - 4-Tier Call Queue &amp; Scripts:</strong> Dial follow-ups due, hot uncalled leads, no-answer retries, and warm prospects using cold-call, WhatsApp, and email scripts in four tones.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <h2>Exhaustive Functional Guide</h2>
+        <p class="section-intro">Discovery, verification, scoring, and outbound execution in one unified workspace.</p>
+        <div class="feature-grid">
+          <div class="card">
+            <span class="badge">Discovery</span>
+            <h3>Natural-Language Search</h3>
+            <p>Type roles, cities, industries, and intent in plain English. Leads parses them into entity-aware filters and cascades across registries, directories, and live crawls.</p>
+          </div>
+          <div class="card">
+            <span class="badge">India Data</span>
+            <h3>MCA Registry &amp; Reverse Lookup</h3>
+            <p>Pull CIN, incorporation date, authorized capital, company status, and registered directors, or paste a website/email domain for instant reverse lookup.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Scoring</span>
+            <h3>Qualification with Reasons</h3>
+            <p>Urgency, Contactability, and Conversion Likelihood sub-scores roll up into A+ to C grades with clear written explanations and suggested next actions.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Compliance</span>
+            <h3>Controlled Contact Reveals</h3>
+            <p>Contact details stay masked by default until a rep explicitly reveals them, protecting credits and tracking reveal counts.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Execution</span>
+            <h3>4-Tier Prioritised Call Queue</h3>
+            <p>Automatically orders Follow-up due, Hot uncalled, No-answer retry, and Warm unworked leads with one-click dispositions.</p>
+          </div>
+          <div class="card">
+            <span class="badge">AI Scripts</span>
+            <h3>4-Tone Outreach Assistant</h3>
+            <p>Generate cold-call openers, WhatsApp messages, and email pitches in Assertive, Consultative, Friendly, or Direct tones.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Follow-Ups</span>
+            <h3>Task Board, Snooze &amp; Timeline</h3>
+            <p>Filter tasks by status and due date, snooze leads out of the queue until ready, and pin critical notes on a unified timeline.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Imports</span>
+            <h3>4-Tier CSV Deduplication</h3>
+            <p>Stream-parse CSVs with column auto-mapping, import previews, and dedupe across phone, email, LinkedIn URL, and fuzzy company+name.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Analytics</span>
+            <h3>Lists &amp; Team Leaderboard</h3>
+            <p>Organize leads into named lists with conversion stats, 7-day call-volume charts, and daily rep activity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ecosystem">
+      <div class="container">
+        <h2>Inside the Flocci Ecosystem</h2>
+        <p class="section-intro">Leads connects outbound prospecting directly to downstream project execution, research surveys, and Graph Search.</p>
+        <div class="split-grid">
+          <div class="card">
+            <h3>Flocci Graph &amp; Graph Search</h3>
+            <p>Leads emits PII-free operational events (<code>leads.search.completed</code>, <code>leads.prospect.created</code>, <code>leads.prospect.enriched</code>, <code>leads.prospect.status_changed</code>). Query text and prospect contact details never enter the Graph.</p>
+            <p>Ask <a href="https://search.flocci.in">Flocci Graph Search</a> about weekly search volume, provider mix, and conversion rates, or open Leads panels inline.</p>
+          </div>
+          <div class="card">
+            <h3>Sibling Products &amp; Shared Account</h3>
+            <p>Follow-up status changes can feed tasks into <strong>Flocci Projects</strong> (<code>leads_followup_to_projects</code>), and saved research segments feed <code>audience.segment@1</code> cues into <strong>Flocci Pulse</strong>.</p>
+            <p>Start free with one <a href="https://account.flocci.in/plans">Flocci Account</a>: 1,000 Founders Gift credits + 500 free monthly credits.</p>
+          </div>
+        </div>
+        <div class="hero-media" style="margin-top: 24px;">
+          <img src="hero.png" alt="Flocci Leads Product Showcase" />
+        </div>
+      </div>
+    </section>
+
+    <section id="compare">
+      <div class="container">
+        <h2>How Flocci Leads Compares</h2>
+        <p class="section-intro">Purpose-built for Indian B2B prospecting and daily call execution.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th>Flocci Leads</th>
+                <th>Apollo.io</th>
+                <th>ZoomInfo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>India SMB &amp; MCA Coverage</strong></td>
+                <td>MCA registries (CIN, capital, directors), Indian directories &amp; live crawls</td>
+                <td>Weak outside US/EU tech</td>
+                <td>Enterprise US/EU focus</td>
+              </tr>
+              <tr>
+                <td><strong>Pricing Model</strong></td>
+                <td>Free to start (1,000 Founders Gift + 500/mo credits); pay-as-you-go</td>
+                <td>Per-seat subscriptions + export caps</td>
+                <td>Expensive annual enterprise contracts</td>
+              </tr>
+              <tr>
+                <td><strong>Qualification Reasons</strong></td>
+                <td>Urgency, Contactability &amp; Conversion scores with written explanations</td>
+                <td>Basic filters without fit reasoning</td>
+                <td>Enterprise intent add-ons</td>
+              </tr>
+              <tr>
+                <td><strong>Contact Reveal Control</strong></td>
+                <td>Masked until reveal; inspect fit first</td>
+                <td>Credits consumed on bulk export</td>
+                <td>Bulk seat/credit commitments</td>
+              </tr>
+              <tr>
+                <td><strong>Call Queue &amp; Scripts</strong></td>
+                <td>Built-in 4-tier queue, snooze, and cold-call/WhatsApp/email scripts</td>
+                <td>Email sequences; no WhatsApp/call queue</td>
+                <td>Requires separate engagement tools</td>
+              </tr>
+              <tr>
+                <td><strong>Connected Ecosystem</strong></td>
+                <td>Native Flocci Graph, Graph Search, Projects &amp; Pulse</td>
+                <td>Isolated sales stack</td>
+                <td>Isolated sales stack</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <div class="card">
+            <h3>How is Flocci Leads built for India?</h3>
+            <p>It combines MCA company registry signals, Indian business directories, OpenStreetMap, Google Places, and live crawls with India-tuned outreach scripts.</p>
+          </div>
+          <div class="card">
+            <h3>Do I spend credits just by searching?</h3>
+            <p>Contact details are masked by default. You inspect qualification reasons and sources first, and only spend reveal credits on leads you choose to work.</p>
+          </div>
+          <div class="card">
+            <h3>Can I import my existing spreadsheets?</h3>
+            <p>Yes. Upload CSVs with automatic column detection, preview counts, and 4-tier deduplication across phone, email, LinkedIn URL, and fuzzy company+name.</p>
+          </div>
+          <div class="card">
+            <h3>Does prospect PII enter Flocci Graph?</h3>
+            <p>No. Only aggregate search counts, source lists, and anonymous status transitions enter the Graph.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Flocci Technologies. Powered by Flocci.</div>
+      <div class="footer-links">
+        <a href="https://leads.flocci.in">Live App</a>
+        <a href="https://account.flocci.in/plans">Plans</a>
+        <a href="https://flocci.in">Flocci Ecosystem</a>
+        <a href="https://github.com/heyAfsar/flocci-leads">GitHub</a>
+        <a href="llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

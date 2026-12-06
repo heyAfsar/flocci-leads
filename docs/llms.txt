@@ -1,0 +1,24 @@
+# Flocci Leads
+> Put a serious prospecting engine behind your team.
+
+Flocci Leads (https://leads.flocci.in) is an India-first B2B lead-intelligence and cold-outreach engine built by Flocci Technologies (https://flocci.in). It discovers businesses from MCA registries, directories, and live crawls, scores and qualifies every lead with clear reasons, masks contacts until reveal, and feeds a 4-tier prioritised call queue with AI outreach scripts.
+
+## Key Links
+- Live App: https://leads.flocci.in
+- Documentation & Showcase: https://heyafsar.github.io/flocci-leads/
+- Flocci Ecosystem: https://flocci.in
+- Plans & Free Credits: https://account.flocci.in/plans
+
+## Core Capabilities
+- Natural-Language & Multi-Source Discovery: Parses plain-English queries into entity-aware filters and cascades across MCA company registries (CIN, incorporation date, authorized capital, directors), OpenStreetMap, Google Places, Indian directories, and live website crawls.
+- Qualification with Reasons: Urgency, Contactability, and Conversion Likelihood sub-scores with A+ to C grades, written explanations, and suggested next actions.
+- Controlled Contact Reveals: Phone numbers and emails stay masked until revealed, with full reveal audit tracking.
+- 4-Tier Prioritised Call Queue: Automatically ranks Follow-up due, Hot uncalled, No-answer retry, and Warm unworked prospects with one-click dispositions.
+- AI Outreach Scripts: Generates cold-call openers, WhatsApp messages, and email pitches in four tones (Assertive, Consultative, Friendly, Direct).
+- Task Board, Snooze & Unified Timeline: Live task filtering, real lead snoozing, and pinned notes.
+- 4-Tier CSV Deduplication: Stream-parses CSV imports with preview counts and dedupe across phone, email, LinkedIn URL, and fuzzy company+name.
+
+## Flocci Ecosystem & Graph
+- Emits PII-free events to Flocci Graph: leads.search.completed, leads.prospect.created, leads.prospect.enriched, leads.prospect.status_changed.
+- Connects with Flocci Graph Search (https://search.flocci.in), Flocci Projects (leads_followup_to_projects), and Flocci Pulse (audience.segment@1).
+- Free to start with a Flocci Account: 1,000 Founders Gift credits + 500 free monthly credits.
